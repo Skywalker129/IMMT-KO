@@ -1,0 +1,20 @@
+# Data files (too large)
+data/*.tar.gz
+data/*.rds
+data/*.mtx.gz
+data/*.tsv.gz
+data/Control/
+data/IR_2h/
+data/IR_6h/
+data/A549*/
+
+# Results (generated)
+results/*.rds
+results/*.csv
+results/*.png
+results/*.txt
+
+# R temp files
+.Rhistory
+.RData
+.Rproj.user/
